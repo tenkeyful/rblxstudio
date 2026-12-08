@@ -37,19 +37,18 @@ I spent an ungodly amount of time reading Luau code.
 | `Ctrl + Minus (-)` | Zoom Out |
 | `Ctrl + 0` | Reset Zoom |
 
-## Bookmarks 
-- DevForum:
-    - [Data structures](https://create.roblox.com/docs/luau#data-structures)
-    - [Coding concept - abstraction](https://create.roblox.com/docs/en-us/tutorials/fundamentals/coding-6/coding-concept-abstraction)
-    - [Coding concept - algorithms](https://create.roblox.com/docs/en-us/tutorials/fundamentals/coding-6/coding-concept-algorithms)
-    - [OpenTextChatService - Open-Source Implementation of TextChatService](https://devforum.roblox.com/t/opentextchatservice-open-source-implementation-of-textchatservice/3605944)
-    - [Client CoreScripts GitHub Repository & Semi-Comprehensive Overview](https://devforum.roblox.com/t/client-corescripts-github-repository-semi-comprehensive-overview/296518)
-    - [Roblox Lua Style Guide](https://roblox.github.io/lua-style-guide)
-    - [Roblox Code Samples](https://create.roblox.com/store/models?creatorName=Roblox%20Code%20Samples)
-    - [RoProxy.com - A free, rotating proxy for Roblox APIs](https://devforum.roblox.com/t/roproxycom-a-free-rotating-proxy-for-roblox-apis/1508367)
-    - [`“Pls Donate” gamepass fetch method [OPEN-SOURCE]`](https://devforum.roblox.com/t/pls-donate-gamepass-fetch-method-open-source/4545260)
-    - [Your Name Color in Chat — History and How It Works](https://devforum.roblox.com/t/your-name-color-in-chat-%E2%80%94-history-and-how-it-works/2702247)
-    - [A guide to decorate your posts in forum!](https://devforum.roblox.com/t/a-guide-to-decorate-your-posts-in-forum/1762987)
+## DevForum Bookmarks 
+- [Data structures](https://create.roblox.com/docs/luau#data-structures)
+- [Coding concept - abstraction](https://create.roblox.com/docs/en-us/tutorials/fundamentals/coding-6/coding-concept-abstraction)
+- [Coding concept - algorithms](https://create.roblox.com/docs/en-us/tutorials/fundamentals/coding-6/coding-concept-algorithms)
+- [OpenTextChatService - Open-Source Implementation of TextChatService](https://devforum.roblox.com/t/opentextchatservice-open-source-implementation-of-textchatservice/3605944)
+- [Client CoreScripts GitHub Repository & Semi-Comprehensive Overview](https://devforum.roblox.com/t/client-corescripts-github-repository-semi-comprehensive-overview/296518)
+- [Roblox Lua Style Guide](https://roblox.github.io/lua-style-guide)
+- [Roblox Code Samples](https://create.roblox.com/store/models?creatorName=Roblox%20Code%20Samples)
+- [RoProxy.com - A free, rotating proxy for Roblox APIs](https://devforum.roblox.com/t/roproxycom-a-free-rotating-proxy-for-roblox-apis/1508367)
+- [`“Pls Donate” gamepass fetch method [OPEN-SOURCE]`](https://devforum.roblox.com/t/pls-donate-gamepass-fetch-method-open-source/4545260)
+- [Your Name Color in Chat — History and How It Works](https://devforum.roblox.com/t/your-name-color-in-chat-%E2%80%94-history-and-how-it-works/2702247)
+- [A guide to decorate your posts in forum!](https://devforum.roblox.com/t/a-guide-to-decorate-your-posts-in-forum/1762987)
 
 ## Creations
 Unfortunately, I didn't make a backup before permanently deleting my Roblox account, so all of my published models are gone forever. Meanwhile, I've completely lost access to my experiences' source code.
@@ -65,9 +64,7 @@ Unfortunately, I didn't make a backup before permanently deleting my Roblox acco
 - [`[WB] my cringey game`](https://www.roblox.com/games/4806434866/my-cringey-game)
 
 ## [AI Assistant](https://create.roblox.com/docs/assistant)
-```
-Search for every SoundId that references any of the provided moderated asset IDs. Report every match with its full instance path. Report them to me and do not modify anything.
-```
+- ```Search for every SoundId that references any of the provided moderated asset IDs. Report every match with its full instance path. Report them to me and do not modify anything.```
 ```
 Review all Instance.new() call and verify that the final property assignment sets Instance.Parent, with Parent assigned only after all other properties. Report any violations with the script path and relevant code; do not modify anything.
 ```
