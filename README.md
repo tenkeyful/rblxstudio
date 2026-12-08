@@ -60,7 +60,7 @@ Unfortunately, I didn't make a backup before permanently deleting my Roblox acco
 - [roux land](https://www.roblox.com/games/6129595366/roux-land)
 - [Coolin'](https://www.roblox.com/games/5376010497/Coolin)
 - [Éclaircie](https://www.roblox.com/games/1696139323/claircie)
-- [Test 101](https://www.roblox.com/games/6354289354/Test-101) --> check [here](https://github.com/tenkeyful/rblxstudio/tree/main/luau.Test%20101) [here](/tree/main/luau.Test%20101)
+- [Test 101](https://www.roblox.com/games/6354289354/Test-101) --> check [here](https://github.com/tenkeyful/rblxstudio/tree/main/luau.Test%20101)
 - [`[WB] my cringey game`](https://www.roblox.com/games/4806434866/my-cringey-game)
 
 ## [AI Assistant](https://create.roblox.com/docs/assistant)
