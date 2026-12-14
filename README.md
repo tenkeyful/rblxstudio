@@ -1,3 +1,6 @@
+## How I've learned programming
+WIP
+
 ## [Lua Learning](https://devforum.roblox.com/t/lua-learning-official-website/496330)
 Tutorials I've written since I was in 9th grade.
 - [Player Joined/Left Message](md.Lua%20Learning/PlayerJoinedOrLeftMessage.md)
@@ -18,24 +21,6 @@ I spent an ungodly amount of time reading Luau code.
 - `next()`
 - `select()`
 - `:Once()`
-
-## Shortcuts
-| Hotkey | Action |
-| --- | --- |
-| `F5` | Start Game |
-| `Shift + F5` | Stop Game |
-| `Ctrl + P` | Search Object/Script |
-| `Ctrl + Alt + P` | Insert Script |
-| `Ctrl + Alt + O` | Open Output Window |
-| `Ctrl + Shift + R` | Rename Variable/Object |
-| `Ctrl + Shift + D` | Duplicate Line |
-| `Ctrl + D` | Multi-Select Next Match |
-| `Ctrl + Shift + [` | Collapse Current Fold |
-| `Ctrl + Shift + E` | Collapse All Folds |
-| `Ctrl + E` | Expand All Folds |
-| `Ctrl + Plus (+)` | Zoom In |
-| `Ctrl + Minus (-)` | Zoom Out |
-| `Ctrl + 0` | Reset Zoom |
 
 ## DevForum Bookmarks 
 - [Data structures](https://create.roblox.com/docs/luau#data-structures)
